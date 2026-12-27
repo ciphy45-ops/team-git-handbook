@@ -16,3 +16,7 @@ Example Git Commands
 
 git status
 git log --oneline
+
+## Importance of Software Engineering
+
+Software engineering helps developers create reliable, maintainable, secure, and efficient software. It also improves teamwork and reduces development costs.
